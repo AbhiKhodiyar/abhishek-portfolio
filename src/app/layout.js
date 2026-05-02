@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   // Added metadataBase to resolve the 'localhost' build warning
-  metadataBase: new URL('https://abhishekkhodiyar.vercel.app'), 
+  metadataBase: new URL('https://abhishek-khodiyar.vercel.app'), 
   title: "Abhishek Khodiyar | Full-Stack Developer & Data Enthusiast",
   description: "Portfolio of Abhishek Khodiyar, a Full-Stack Developer and Data Enthusiast specialized in AI-driven automation, scalable web apps, and data engineering.",
   keywords: ["Abhishek Khodiyar", "Full-Stack Developer", "Data Enthusiast", "React Developer", "Next.js Portfolio", "AI Automation", "Vadodara"],
@@ -22,7 +22,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://abhishekkhodiyar.vercel.app", 
+    url: "https://abhishek-khodiyar.vercel.app", 
     title: "Abhishek Khodiyar | Full-Stack Developer & Data Enthusiast",
     description: "Building scalable, intelligent web apps with a focus on performance and AI integration.",
     siteName: "Abhishek Khodiyar Portfolio",
